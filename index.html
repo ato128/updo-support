@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Updo — Destek / Support</title>
+<style>
+  :root{ --bg:#080C18; --surface:#12172A; --border:rgba(255,255,255,.08);
+         --cyan:#2DD4FF; --purple:#7C3AED; --text:#EAF0FF; --muted:#9AA3B8; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro","Segoe UI",Roboto,sans-serif;
+        background:var(--bg); color:var(--text); line-height:1.6; }
+  .wrap{ max-width:720px; margin:0 auto; padding:56px 22px 80px; }
+  .eyebrow{ font-size:12px; font-weight:800; letter-spacing:2.5px; color:var(--cyan);
+            text-transform:uppercase; margin-bottom:14px; }
+  h1{ font-size:40px; font-weight:900; margin:0 0 8px; letter-spacing:-.5px; }
+  h1 .grad{ background:linear-gradient(120deg,var(--cyan),var(--purple));
+            -webkit-background-clip:text; background-clip:text; color:transparent; font-style:italic; font-weight:600; }
+  h2{ font-size:20px; font-weight:800; margin:40px 0 12px; }
+  p{ color:var(--muted); margin:0 0 14px; }
+  a{ color:var(--cyan); text-decoration:none; }
+  a:hover{ text-decoration:underline; }
+  .card{ background:var(--surface); border:1px solid var(--border); border-radius:20px;
+         padding:22px 24px; margin:18px 0; }
+  .btn{ display:inline-block; background:linear-gradient(120deg,var(--cyan),var(--purple));
+        color:#fff; font-weight:800; padding:14px 26px; border-radius:999px; margin-top:6px; }
+  .row{ display:flex; gap:12px; flex-wrap:wrap; margin-top:18px; }
+  .row a.ghost{ background:transparent; border:1px solid var(--border); color:var(--text);
+                padding:14px 22px; border-radius:999px; font-weight:700; }
+  .faq q{ display:block; font-weight:700; color:var(--text); margin-top:18px; }
+  footer{ margin-top:56px; padding-top:24px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); }
+  .en{ margin-top:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">UPDO SUPPORT</div>
+  <h1>Yardıma mı ihtiyacın var? <span class="grad">Buradayız.</span></h1>
+  <p>Updo — öğrenciler için akıllı odak, planlama ve birlikte çalışma uygulaması.
+     Her türlü soru, sorun ya da geri bildirim için bize yaz.</p>
+
+  <div class="card">
+    <h2 style="margin-top:0">📩 İletişim / Contact</h2>
+    <p>En hızlı yol e-posta. Genelde <strong>24–48 saat</strong> içinde dönüyoruz.</p>
+    <a class="btn" href="mailto:updooapp@gmail.com">updooapp@gmail.com</a>
+  </div>
+
+  <div class="row">
+    <a class="ghost" href="privacy.html">Gizlilik Politikası</a>
+    <a class="ghost" href="terms.html">Kullanım Koşulları</a>
+  </div>
+
+  <h2>Sık Sorulanlar</h2>
+  <div class="faq">
+    <q>Aboneliğimi nasıl iptal ederim?</q>
+    <p>iPhone → Ayarlar → [Apple Kimliğin] → Abonelikler → Updo → İptal Et. Abonelikler App Store üzerinden yönetilir.</p>
+    <q>Şifremi unuttum, ne yapmalıyım?</q>
+    <p>Giriş ekranında "Şifreni mi unuttun?" bağlantısına dokun; e-postana 6 haneli bir kod gönderilir.</p>
+    <q>Verilerimi / hesabımı nasıl silerim?</q>
+    <p>Uygulama içinden Profil → Hesap → Hesabı Sil ile tüm verilerin kalıcı olarak silinir. Ya da bize yaz, biz silelim.</p>
+    <q>Sohbette uygunsuz bir içerik/kullanıcı gördüm.</q>
+    <p>İlgili mesaja/kullanıcıya uzun basıp <strong>Bildir</strong> veya <strong>Engelle</strong> seçeneğini kullan. Şikayetler 24 saat içinde incelenir. Acil durumda updooapp@gmail.com adresine yaz.</p>
+  </div>
+
+  <div class="en">
+    <h2>English</h2>
+    <p>Updo is a focus, planning and study-together app for students. For any question, issue or feedback, email us at
+       <a href="mailto:updooapp@gmail.com">updooapp@gmail.com</a> — we usually reply within 24–48 hours.
+       To report abusive content or block a user, long-press the message/user in chat and choose <strong>Report</strong> or <strong>Block</strong>.</p>
+  </div>
+
+  <footer>© 2026 Updo · Atakan Ortaç · updooapp@gmail.com</footer>
+</div>
+</body>
+</html>
